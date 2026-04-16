@@ -1,2 +1,2 @@
-# Html_test
-This is my first repo to put my html project
+# Git learning 
+This is my first repo put in Git hub
